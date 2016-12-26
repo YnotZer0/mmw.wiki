@@ -16,6 +16,17 @@ once you step between 2->3, then 3->4, the 4->5 worlds can be vastly different.
 Think of #1 world having cars driving on roads and #5 having flying cars, that sort of thing.
 
 
+
 Future:
 Users can build their own world
 overlay and integrate with other worlds in novel and interesting ways
+
+
+
+
+Technical:
+
+We shall use the Unreal engine to create the UI.
+This will call out to C++ code that will do the actual grunt work.
+
+I could have used the Unity engine and C#, but....y'know....
